@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-B">
+        <title>coffee and tea with order buttons</title>
+        <style>
+            .container{
+                display:flex;
+                gap:20px;
+                font-family:arial,sans-serif;
+            }
+            .drink-card{
+                background-coor:#f4efe6;
+                border:2px solid #8b5a2b;
+                border-radius:10px;
+                text-align:center;
+                width:220px;
+                padding:25px;
+            }
+          .drink-card img{
+            width:100%;
+            height:160px;
+            object-fit:cover;
+            border-radius:6px;
+          }
+          .drink-card h3{
+            margin:15px 0;
+            color:#4a2c11;
+          }
+          .order-btn{
+            background-color:#8b5a2b;
+            color:white;
+            border:none;
+            border-radius:5px;
+            font-size:16px;
+            cursor:pointer;
+            padding:10px 24px;
+          }
+          .order-btn:hover{
+            background-color:#6b4423;
+          }
+
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="drink-card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.nc-mquIN9lfOGPeneg7T1QHaFS?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <h3>hot coffee</h3>
+                <button class="order-btn">order now </button>
+            </div>
+            <div class="drink-card">
+                <img src="https://static.vecteezy.com/system/resources/previews/071/455/124/non_2x/top-view-of-coffee-latte-with-artistic-latte-art-surrounded-by-coffee-beans-on-a-wooden-table-free-photo.jpg">
+                <h3>milk tea</h3>
+                <button class="order-btn">order now</button>
+            </div>
+        </div>
+    </body>
+</html>
